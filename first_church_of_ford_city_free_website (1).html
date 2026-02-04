@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Church of Ford City</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f7f7f7;
+    }
+    header {
+      background: #2c3e50;
+      color: #fff;
+      padding: 2rem 1rem;
+      text-align: center;
+    }
+    nav {
+      background: #34495e;
+      padding: 0.5rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 1.5rem;
+      background: #fff;
+    }
+    h2 {
+      color: #2c3e50;
+      margin-top: 2rem;
+    }
+    .service-times, .contact {
+      background: #ecf0f1;
+      padding: 1rem;
+      border-radius: 6px;
+      margin-top: 1rem;
+    }
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+
+    /* Slideshow styles */
+    .slideshow-container {
+      position: relative;
+      max-width: 100%;
+      margin: 1.5rem auto;
+      overflow: hidden;
+      border-radius: 6px;
+    }
+    .slides {
+      display: none;
+      width: 100%;
+    }
+    .prev, .next {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      width: auto;
+      padding: 16px;
+      margin-top: -22px;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+      transition: 0.6s ease;
+      border-radius: 0 3px 3px 0;
+      user-select: none;
+      background-color: rgba(0,0,0,0.5);
+    }
+    .next {
+      right: 0;
+      border-radius: 3px 0 0 3px;
+    }
+    .prev:hover, .next:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+    .dots-container {
+      text-align: center;
+      margin-top: 8px;
+    }
+    .dot {
+      cursor: pointer;
+      height: 15px;
+      width: 15px;
+      margin: 0 3px;
+      background-color: #bbb;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.6s ease;
+    }
+    .active, .dot:hover {
+      background-color: #717171;
+    }
+    .ccc-logo {
+      max-width: 150px;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>First Church of Ford City</h1>
+    <p>Serving Christ • Loving Our Community • Standing on God’s Word</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#beliefs">Beliefs</a>
+    <a href="#contact">Contact</a>
+    <a href="https://www.facebook.com/Firstchurchfc" target="_blank">Facebook</a>
+  </nav>
+
+  <div class="container">
+    <section id="about">
+      <h2>Welcome</h2>
+      <p>
+        Welcome to <strong>First Church of Ford City</strong>. We are a Christ-centered
+        congregation committed to worship, prayer, Bible teaching, and serving our
+        community. We are proud members of the <strong>Conservative Congregational Christian Conference</strong>.
+      </p>
+      <a href="https://www.ccccusa.com" target="_blank">
+        <img class="ccc-logo" src="https://www.ccccusa.com/wp-content/uploads/2020/02/CCCC-Logo.png" alt="Conservative Congregational Christian Conference Logo">
+      </a>
+      <p style="margin-top:0.5rem;">
+        Learn more about the <a href="https://www.ccccusa.com" target="_blank">Conservative Congregational Christian Conference</a>.
+      </p>
+
+      <h3>Pastor’s Welcome</h3>
+      <p>
+        Greetings in the name of our Lord and Savior Jesus Christ. I invite you to join us
+        as we seek to honor God through worship, the preaching of His Word, and loving
+        fellowship. Whether you are searching for a church home or simply visiting, you are
+        always welcome here.
+      </p>
+      <p><em>— Pastor Randy Herbe</em></p>
+
+      <!-- Slideshow -->
+      <div class="slideshow-container">
+        <img class="slides" src="church1.jpg" alt="Church Image 1">
+        <img class="slides" src="church2.jpg" alt="Church Image 2">
+        <img class="slides" src="church3.jpg" alt="Church Image 3">
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+      </div>
+      <div class="dots-container">
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+        <span class="dot" onclick="currentSlide(3)"></span>
+      </div>
+
+    </section>
+
+    <section id="verse">
+      <h2>Bible Verse of the Week</h2>
+      <blockquote style="background:#ecf0f1;padding:1rem;border-left:5px solid #2c3e50;">
+        “For where two or three are gathered in my name, there am I among them.”<br />
+        <strong>Matthew 18:20 (ESV)</strong>
+      </blockquote>
+    </section>
+
+    <section id="services">
+      <h2>Worship Services</h2>
+      <div class="service-times">
+        <p><strong>Sunday Worship:</strong> 10:00 AM</p>
+      </div>
+    </section>
+
+    <section id="beliefs">
+      <h2>Our Pastor</h2>
+      <p>
+        Our church is led by <strong>Pastor Randy Herbe</strong>, who is committed to faithful preaching,
+        biblical teaching, and shepherding our congregation with care and prayer.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <div class="contact">
+        <p><strong>Address:</strong> 410 10th Street, Ford City, PA 16226</p>
+        <p><strong>Phone:</strong> (Add phone number)</p>
+        <p><strong>Email:</strong> <a href="mailto:firstchurchfc@gmail.com">firstchurchfc@gmail.com</a></p>
+        <p>
+          <strong>Support Our Ministry:</strong><br />
+          <a href="#" style="display:inline-block;margin-top:8px;padding:10px 16px;background:#2c3e50;color:#fff;text-decoration:none;border-radius:6px;">Donate</a>
+          <p style="margin-top:0.75rem;font-size:0.95rem;">
+            Donations may also be mailed to:<br />
+            <strong>First Church of Ford City</strong><br />
+            410 10th Street<br />
+            Ford City, PA 16226
+          </p>
+        </p>
+      </div>
+
+      <h3>Prayer Request</h3>
+      <form style="margin-top:1rem;" onsubmit="alert('Thank you for your prayer request.'); return false;">
+        <p>
+          <label>Name (optional):<br />
+            <input type="text" style="width:100%;padding:8px;" />
+          </label>
+        </p>
+        <p>
+          <label>Email (optional):<br />
+            <input type="email" style="width:100%;padding:8px;" />
+          </label>
+        </p>
+        <p>
+          <label>Prayer Request:<br />
+            <textarea rows="4" style="width:100%;padding:8px;"></textarea>
+          </label>
+        </p>
+        <button type="submit" style="padding:10px 16px;background:#34495e;color:#fff;border:none;border-radius:6px;">Submit Prayer Request</button>
+      </form>
+
+      <h3 style="margin-top:2rem;">Find Us</h3>
+      <iframe
+        src="https://www.google.com/maps?q=Corner%20of%2010th%20Street%20and%204th%20Avenue%20Ford%20City%20PA%2016226&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;border-radius:6px;"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </section>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 First Church of Ford City | Conservative Congregational Christian Conference</p>
+  </footer>
+
+  <script>
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function plusSlides(n) {
+      showSlides(slideIndex += n);
+    }
+
+    function currentSlide(n) {
+      showSlides(slideIndex = n);
+    }
+
+    function showSlides(n) {
+      let i;
+      let slides = document.getElementsByClassName("slides");
+      let dots = document.getElementsByClassName("dot");
+      if (n > slides.length) {slideIndex = 1}
+      if (n < 1) {slideIndex = slides.length}
+      for (i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      for (i = 0; i < dots.length; i++) {
+        dots[i].className = dots[i].className.replace(" active", "");
+      }
+      slides[slideIndex-1].style.display = "block";
+      dots[slideIndex-1].className += " active";
+    }
+  </script>
+
+</body>
+</html>
